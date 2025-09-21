@@ -1,0 +1,29 @@
+[
+    {
+        "model_type": "yolo",
+        "model_path": "yolov8n.pt",
+        "confidence_threshold": 0.5,
+        "nms_threshold": 0.4,
+        "max_detections": 100,
+        "input_size": [640, 640],
+        "device": "auto"
+    },
+    {
+        "model_type": "grounding_dino",
+        "model_path": "IDEA-Research/grounding-dino-base",
+        "confidence_threshold": 0.4,
+        "nms_threshold": 0.3,
+        "max_detections": 50,
+        "input_size": [800, 800],
+        "device": "auto"
+    },
+    {
+        "model_type": "cv_fallback",
+        "model_path": "",
+        "confidence_threshold": 0.3,
+        "nms_threshold": 0.5,
+        "max_detections": 20,
+        "input_size": [640, 640],
+        "device": "cpu"
+    }
+]
